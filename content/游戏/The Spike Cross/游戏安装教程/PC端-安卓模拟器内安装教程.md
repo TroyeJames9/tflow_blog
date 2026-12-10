@@ -6,12 +6,12 @@ aliases:
 **本文章**永久分享链接： https://tflow.top/TheSpike/download_mumu
 
 > [!WARNING] 学习本教程的前置条件，你别几把不看。
-> - 必须掌握[游戏安装前置条件](游戏/The%20Spike%20Cross/游戏安装教程/游戏安装前置条件.md)的内容，但需注意！！！<span style="color: #ff7575">其中配置魔法章节必须选择学习</span>[开源-链接导入版](国外/开源-链接导入版.md)，**<span style="color: #ff7575">并在电脑全程开启开源魔法工具（proxy）</span>**
+> - 必须掌握[游戏安装前置条件](游戏/The%20Spike%20Cross/游戏安装教程/游戏安装前置条件.md)的内容，但需注意！！！<span style="color: #ff7575">其中配置魔法章节必须选择学习</span>魔法，**<span style="color: #ff7575">并在电脑全程开启开源魔法工具（proxy）</span>**
 > - 本教程适用于 WIN10、WIN11、macOS 设备。
 
 # 安装国际版mumuplayer 12并配置
 
-务必如下图所示开启 **<span style="color: #ff7575">全局</span>** 魔法 和 浏览器无痕模式 访问 https://www.mumuplayer.com/ ，根据自己的设备选择对应版本下载并安装，**务必确认以下界面才是国际版界面**
+务必如下魔法: #ff7575">全局</span>** 魔法 和 浏览器无痕模式 访问 https://www.mumuplayer.com/ ，根据自己的设备选择对应版本下载并安装，**务必确认以下界面才是国际版界面**
 
 如果**安装进度很慢**，请尝试使用其他 `全球自动`策略（比如全球自动4）
 
